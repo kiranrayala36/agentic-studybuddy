@@ -1,0 +1,368 @@
+{
+  "fce2a30d-e58c-4bd1-a7e5-e3f33e0b2abc": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T10:42:37.565805",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "What is the document about?",
+      "timestamp": "2026-01-28T10:42:54.798602",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThis medical certificate from LF Hospital, issued on December 24, 2025 by Dr. Smith, confirms a patient (T311434.006) was admitted for maternity care. It recommends a medical leave from December 31, 2025 to February 24, 2026 for postpartum recovery, qualifying as a serious health condition under FMLA, with potential for follow-up appointments.",
+      "timestamp": "2026-01-28T10:42:54.799622",
+      "metadata": {}
+    }
+  ],
+  "6014ee9b-224c-48dc-8522-e4bcbffe2986": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T10:46:38.829225",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "What is the document about?",
+      "timestamp": "2026-01-28T10:46:45.421878",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThis Medical Certificate from LF Hospital, issued on December 24, 2025 by Dr. Smith, confirms a patient (T311434.006) was admitted for maternity care and requires medical leave from December 31, 2025 to February 24, 2026 for postpartum recovery. The condition qualifies for FMLA and may necessitate follow-up appointments.",
+      "timestamp": "2026-01-28T10:46:45.423075",
+      "metadata": {}
+    }
+  ],
+  "c75afda9-22d9-45b3-853c-94e8570cb2d0": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T10:49:49.183219",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about?\n",
+      "timestamp": "2026-01-28T10:50:03.450928",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThis Medical Certificate from LF Hospital, issued on December 24, 2025 by Dr. Smith, confirms a patient (T311434.006) was admitted for maternity care and requires medical leave from December 31, 2025 to February 24, 2026 for postpartum recovery. The condition qualifies for FMLA and may necessitate follow-up appointments.",
+      "timestamp": "2026-01-28T10:50:03.452570",
+      "metadata": {}
+    }
+  ],
+  "6603852c-2eff-410e-bf06-4c4e23e29849": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T11:09:18.045832",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about?",
+      "timestamp": "2026-01-28T11:09:22.197170",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThis Medical Certificate from LF Hospital, issued on December 24, 2025 by Dr. Smith, confirms a patient (T311434.006) was admitted for maternity care and requires medical leave from December 31, 2025 to February 24, 2026 for postpartum recovery. The condition qualifies for FMLA and may necessitate follow-up appointments.",
+      "timestamp": "2026-01-28T11:09:22.202697",
+      "metadata": {}
+    }
+  ],
+  "b94a33b9-5261-416a-8852-dda156d9c33d": [
+    {
+      "role": "system",
+      "content": "Intent classified as: flashcards",
+      "timestamp": "2026-01-28T11:09:41.946097",
+      "metadata": {
+        "intent": "flashcards"
+      }
+    },
+    {
+      "role": "user",
+      "content": "generate flash cards",
+      "timestamp": "2026-01-28T11:09:45.767303",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nHere are 5 flashcards based on the provided text, in the requested Q&A format:\n\nQ: What is the patient\u2019s name?\nA: T311434.006\n\nQ: What is the primary reason for the patient\u2019s hospital admission?\nA: Maternity care (pregnancy and delivery).\n\nQ: What is the recommended medical leave period for the patient?\nA: From 31-Dec-2025 to 24-Feb-2026.\n\nQ: Does this condition qualify for leave under the Family and Medical Leave Act (FMLA)?\nA: Yes, the condition qualifies as a serious health condition under FMLA.\n\nQ: Who is the healthcare provider issuing this medical certificate?\nA: Dr. Smith.\n\n\n\n",
+      "timestamp": "2026-01-28T11:09:45.769699",
+      "metadata": {}
+    }
+  ],
+  "a19e736f-d1d9-42c6-b1d1-23ed1b137146": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T11:43:54.044950",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about?",
+      "timestamp": "2026-01-28T11:44:34.357277",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThis medical certificate from LF Hospital, issued on December 24, 2025 by Dr. Smith, confirms a patient (T311434.006) was admitted for maternity care (pregnancy & delivery). The patient is recommended for medical leave from December 31, 2025 to February 24, 2026 for postpartum recovery, qualifying as a serious health condition under FMLA, and may need follow-up appointments. Contact the hospital at +65 3122 2234 for further information.\n\n\n\n",
+      "timestamp": "2026-01-28T11:44:34.362047",
+      "metadata": {}
+    }
+  ],
+  "d2c4fe78-3fc2-4738-8b8f-950574112d3f": [
+    {
+      "role": "system",
+      "content": "Intent classified as: qa",
+      "timestamp": "2026-01-28T11:44:55.683254",
+      "metadata": {
+        "intent": "qa"
+      }
+    },
+    {
+      "role": "user",
+      "content": "create flash cards",
+      "timestamp": "2026-01-28T11:44:58.467072",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "{'answer': '\\nNot found in document.\\n\\n\\n\\n', 'citations': [1]}",
+      "timestamp": "2026-01-28T11:44:58.475589",
+      "metadata": {}
+    }
+  ],
+  "2be96c32-cdda-472e-bb8d-196b95196da3": [
+    {
+      "role": "system",
+      "content": "Intent classified as: flashcards",
+      "timestamp": "2026-01-28T11:45:14.610719",
+      "metadata": {
+        "intent": "flashcards"
+      }
+    },
+    {
+      "role": "user",
+      "content": "generate flashcards",
+      "timestamp": "2026-01-28T11:47:19.848239",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nHere are 5 flashcards based on the provided text, in the requested Q&A format:\n\nQ: What is the patient's name?\nA: T311434.006\n\nQ: What is the primary reason for the patient\u2019s admission to LF Hospital?\nA: Maternity care (pregnancy and delivery).\n\nQ: What is the recommended medical leave period for the patient?\nA: From 31-Dec-2025 to 24-Feb-2026.\n\nQ: Does this condition qualify for FMLA leave?\nA: Yes, the condition qualifies as a serious health condition under the Family and Medical Leave Act (FMLA).\n\nQ: Who is the healthcare provider issuing this medical certificate?\nA: Dr. Smith.\n\n\n\n",
+      "timestamp": "2026-01-28T11:47:19.883595",
+      "metadata": {}
+    }
+  ],
+  "0eb41d35-5c20-4f79-87e9-a364e9dad157": [
+    {
+      "role": "system",
+      "content": "Intent classified as: qa",
+      "timestamp": "2026-01-28T21:58:09.728851",
+      "metadata": {
+        "intent": "qa"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about?",
+      "timestamp": "2026-01-28T21:58:30.359134",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "{'answer': '\\nMedical Certificate (HCP Content) \u2013 Maternity.', 'citations': [1]}",
+      "timestamp": "2026-01-28T21:58:30.361680",
+      "metadata": {}
+    }
+  ],
+  "eec7d4a5-3d8f-438c-90b2-bdbbad19ef74": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-28T22:04:13.162327",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about",
+      "timestamp": "2026-01-28T22:04:26.925300",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "This document contains two medical certificates from LF Hospital for Morgan Blake regarding maternity care (pregnancy and delivery). Both recommend medical leave from approximately December 31st/January 20th, 2026 to February 24th, 2026 for postpartum recovery, qualifying as a serious health condition under FMLA, and potentially requiring follow-up appointments. One certificate is dated December 24th, 2025, the other January 20th, 2026.\n\n\n\n",
+      "timestamp": "2026-01-28T22:04:26.928105",
+      "metadata": {}
+    },
+    {
+      "role": "system",
+      "content": "Intent classified as: qa",
+      "timestamp": "2026-01-28T22:07:21.264238",
+      "metadata": {
+        "intent": "qa"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the hospital name",
+      "timestamp": "2026-01-28T22:07:23.317533",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "{'answer': '\\nLF Hospital', 'citations': [1]}",
+      "timestamp": "2026-01-28T22:07:23.322570",
+      "metadata": {}
+    }
+  ],
+  "1869ad16-815d-406b-a6b0-0d140e30b161": [
+    {
+      "role": "system",
+      "content": "Intent classified as: qa",
+      "timestamp": "2026-01-28T22:17:39.226214",
+      "metadata": {
+        "intent": "qa"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the hospital name?",
+      "timestamp": "2026-01-28T22:17:40.966628",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "{'answer': '\\nLF Hospital', 'citations': [1]}",
+      "timestamp": "2026-01-28T22:17:40.971765",
+      "metadata": {}
+    },
+    {
+      "role": "system",
+      "content": "Intent classified as: flashcards",
+      "timestamp": "2026-01-28T22:18:19.780271",
+      "metadata": {
+        "intent": "flashcards"
+      }
+    },
+    {
+      "role": "user",
+      "content": "generate flash cards",
+      "timestamp": "2026-01-28T22:18:25.512255",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nHere are 5 flashcards based on the provided text, in the requested Q&A format:\n\nQ: What is the patient's name as listed on the medical certificate?\nA: Morgan Blake (and also listed as T311434.006 on one certificate)\n\nQ: What is the primary diagnosis for the patient's hospital admission?\nA: Maternity care (pregnancy and delivery).\n\nQ: What is the recommended medical leave period, according to the certificates?\nA: From 20-Jan-2026 to 24-Feb-2026 *and* from 31-Dec-2025 to 24-Feb-2026.\n\nQ: According to the certificate, does the patient's condition qualify for FMLA leave?\nA: Yes, the condition qualifies as a serious health condition under FMLA.\n\nQ: What is the phone number for LF Hospital?\nA: +65 3122 2234\n\n\n\n",
+      "timestamp": "2026-01-28T22:18:25.518701",
+      "metadata": {}
+    }
+  ],
+  "3f756c24-91e0-4caa-97d7-83094e3011bd": [
+    {
+      "role": "system",
+      "content": "Intent classified as: summary",
+      "timestamp": "2026-01-29T10:09:26.816653",
+      "metadata": {
+        "intent": "summary"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the document about",
+      "timestamp": "2026-01-29T10:10:01.624796",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "\nThese are medical certificates from LF Hospital (+65 3122 2234) for patient T311434.006/Morgan Blake. They document two separate medical leaves:\n\n* **Spine Injury (Work-Related):** Recommended leave from December 30, 2025 to January 29, 2026, qualifying as a serious health condition under FMLA.\n* **Maternity Care (Pregnancy & Delivery):** Recommended leave from January 20, 2026 to February 24, 2026 (multiple certificates with the same dates), also qualifying as a serious health condition under FMLA.\n\nBoth cases note the possibility of intermittent follow-up appointments and direct the recipient to contact the hospital for further information. All certificates are provided by Dr. Smith.\n\n\n\n",
+      "timestamp": "2026-01-29T10:10:01.632142",
+      "metadata": {}
+    }
+  ],
+  "1d47fa1f-bca0-41c8-b1c1-e76c2af9b21c": [
+    {
+      "role": "system",
+      "content": "Intent classified as: qa",
+      "timestamp": "2026-01-29T15:37:06.525760",
+      "metadata": {
+        "intent": "qa"
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the hospital name ?",
+      "timestamp": "2026-01-29T15:37:08.626706",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "{'answer': 'LF Hospital', 'citations': [1]}",
+      "timestamp": "2026-01-29T15:37:08.629938",
+      "metadata": {}
+    },
+    {
+      "role": "system",
+      "content": "Intent classified as: flashcards",
+      "timestamp": "2026-01-29T15:37:26.421162",
+      "metadata": {
+        "intent": "flashcards"
+      }
+    },
+    {
+      "role": "user",
+      "content": "generate fashcards",
+      "timestamp": "2026-01-29T15:39:47.131135",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I encountered an error creating flashcards.",
+      "timestamp": "2026-01-29T15:39:47.183297",
+      "metadata": {}
+    },
+    {
+      "role": "system",
+      "content": "Intent classified as: flashcards",
+      "timestamp": "2026-01-29T15:40:21.188634",
+      "metadata": {
+        "intent": "flashcards"
+      }
+    },
+    {
+      "role": "user",
+      "content": "generate flashcards",
+      "timestamp": "2026-01-29T15:42:28.635276",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I encountered an error creating flashcards.",
+      "timestamp": "2026-01-29T15:42:28.729011",
+      "metadata": {}
+    }
+  ]
+}
